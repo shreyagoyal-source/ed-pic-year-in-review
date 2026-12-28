@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ed PIC year in review</title>
+<meta name="claude:search" content="An animated year-end story for a student education club’s leadership team, tapped through one full screen at a time. Shows three events hosted, a school volunteer program, how often the team met, craft night photos and lessons learned, then an envelope for each teammate that opens to a thank-you card with confetti. Bold flat colours, huge type and moving paper shapes. Also a wrapped, recap or story page.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Figtree:wght@400;600;700&family=Rubik:wght@800;900&display=swap">
+<style>
+:root{color-scheme:light;--ink:#12282d;--teal:#0b6b7a;--sun:#ffe14d;--coral:#ff6b3d;--pink:#ff9ec0;--blue:#2f4fd0;--night:#1c1033}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--night);color:#fff;font:18px/1.5 Figtree,system-ui,sans-serif;overflow:hidden}
+h1,h2,.big{font-family:Rubik,"Arial Black",system-ui,sans-serif;font-weight:900;line-height:1;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,10.5vw,132px)}h2{font-size:clamp(36px,6.6vw,82px)}h3{font:800 clamp(20px,2.6vw,27px)/1.15 Rubik,system-ui,sans-serif;margin:0 0 6px}
+.hand{font-family:"Caveat Brush","Comic Sans MS",cursive;font-weight:400;line-height:1.05;text-wrap:balance}
+p{margin:0;max-width:56ch}img{max-width:100%;display:block}
+#deck{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}#deck::-webkit-scrollbar{display:none}
+.s{flex:0 0 100%;height:100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative;overflow:hidden;background:var(--b);color:var(--f,#fff)}
+.in{position:relative;height:100%;overflow-y:auto;display:grid;align-content:safe center;gap:clamp(14px,2.4vw,28px);padding:52px max(6vw,20px) 92px;max-width:1240px;margin:auto}
+.two{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,5vw,72px);align-items:center}
+#bar{position:fixed;inset:14px max(3vw,14px) auto;display:flex;gap:5px;z-index:5;pointer-events:none}#bar i{flex:1;height:5px;border-radius:3px;background:#0004;overflow:hidden}#bar i::after{content:"";display:block;height:100%;background:#fff;transform:scaleX(0);transform-origin:0 0;transition:transform .5s}#bar .d::after{transform:none}
+nav{position:fixed;inset:auto max(3vw,14px) 18px;display:flex;justify-content:space-between;z-index:5;pointer-events:none}
+nav button{pointer-events:auto;min-width:56px;height:56px;padding:0 24px;border:0;border-radius:28px;background:var(--ink);color:#fff;font:700 18px Figtree,system-ui,sans-serif;cursor:pointer}nav button:hover{background:#000}nav [hidden]{display:block;visibility:hidden}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+/* entrances: held back only on slides not yet reached */
+.a{opacity:0}.on .a{animation:up .6s calc(var(--i,0)*.13s + .15s) cubic-bezier(.2,.9,.3,1.2) both}@keyframes up{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:none}}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}.w>span{display:inline-block;transform:translateY(120%)}.on .w>span{animation:rise .7s calc(var(--n)*.09s + .1s) cubic-bezier(.2,.9,.2,1) both}@keyframes rise{to{transform:none}from{transform:translateY(120%)}}
+.on .pop{animation:pop .8s .35s cubic-bezier(.2,1.6,.4,1) both}.pop{opacity:0}@keyframes pop{from{opacity:0;transform:scale(.2) rotate(-14deg)}to{opacity:1;transform:none}}
+.bg{position:absolute;inset:0;pointer-events:none;overflow:hidden}.bg *{animation-play-state:paused}.on .bg *{animation-play-state:running}
+.rays i{position:absolute;left:50%;top:50%;width:260vmax;height:260vmax;margin:-130vmax;background:repeating-conic-gradient(var(--d) 0 10deg,transparent 0 20deg);animation:turn 70s linear infinite}@keyframes turn{to{transform:rotate(360deg)}}
+.rings i{position:absolute;left:78%;top:50%;width:140vmax;height:140vmax;margin:-70vmax;border-radius:50%;border:5vmax solid var(--d);animation:ring 7s linear infinite;animation-delay:calc(var(--k)*-1.4s)}@keyframes ring{from{transform:scale(0)}to{transform:scale(1.2)}}
+.tape b{display:block;white-space:nowrap;font:900 clamp(90px,21vh,220px)/1.02 Rubik,system-ui,sans-serif;color:var(--d);width:max-content;animation:slide 40s linear infinite}.tape b:nth-child(even){animation-direction:reverse}@keyframes slide{to{transform:translateX(-50%)}}
+.bits i{position:absolute;width:var(--z);height:var(--z);left:var(--x);top:var(--y);background:var(--c);animation:bob var(--t) ease-in-out infinite alternate}@keyframes bob{from{transform:rotate(-12deg) translateY(-24px)}to{transform:rotate(40deg) translateY(34px)}}
+@media(max-width:700px){.two{grid-template-columns:1fr;gap:20px}body{font-size:17px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.a,.pop{opacity:1}.w>span{transform:none}}
+</style></head><body>
+<div id="bar" aria-hidden="true"></div>
+<main id="deck" tabindex="0" aria-label="Year in review story. Use the arrow keys to move.">
+
+<style>.open .in,.mid .in{justify-items:center;text-align:center}.open h1{max-width:11ch}.mid .rings i{left:50%}.mid h2{font-size:clamp(38px,min(9vw,11vh),112px)}.mid .huge{font-size:clamp(170px,38vmin,480px)}.open p{font-size:clamp(20px,2.4vw,28px);font-weight:600}</style>
+<section class="s open on" style="--b:var(--coral);--f:var(--ink);--d:#ff8358"><div class="bg rays"><i></i></div><div class="bg bits" id="b0"></div>
+<div class="in"><h1>Thank you all for an amazing year</h1><p class="a" style="--i:6">Education PIC, 2026–27</p></div></section>
+
+<style>
+.huge{line-height:.8}
+</style>
+<section class="s mid" style="--b:var(--blue);--d:#3d5de0"><div class="bg rings"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i></div>
+<div class="in"><h2>This year we hosted</h2><div class="big huge pop" style="color:var(--sun)" data-to="3">3</div><h2>events</h2></div></section>
+
+<style>
+.evs{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,44px)}.evs img{width:100%;height:min(34vh,420px);object-fit:contain;object-position:0 50%;margin-bottom:16px}
+.evs time{font-weight:700;color:var(--sun)}.evs h3{margin:4px 0 8px}.evs p{font-size:17px;line-height:1.42}.evs .hand{font-size:clamp(21px,2.2vw,28px);line-height:1.1;margin-top:10px;color:var(--pink)}
+.evs article{opacity:0}.on .evs article{animation:swing .8s calc(var(--i)*.35s + .4s) cubic-bezier(.2,1.2,.4,1) both}@keyframes swing{from{opacity:0;transform:translateY(40px) rotate(-8deg) scale(.7)}to{opacity:1;transform:none}}
+@media(max-width:700px){.evs{grid-template-columns:1fr;gap:12px;margin-block:-10px}.evs article{display:grid;grid-template-columns:27% 1fr;gap:14px;align-items:center}.evs img{height:auto;max-height:22vh;margin:0}.evs time{font-size:15px;line-height:1.3;display:block}.evs h3{font-size:18px;margin:1px 0 3px}.evs p{font-size:14.5px;line-height:1.3}.evs .hand{font-size:18px;line-height:1.05;margin-top:3px}}
+@media (prefers-reduced-motion:reduce){.evs article{opacity:1}}
+</style>
+<section class="s" style="--b:var(--night);--d:#2a1a49"><div class="bg tape" data-t="Sichuan Donuts Leadership"></div><div class="in"><div class="evs">
+<article style="--i:0"><img src="mountains.jpg" alt=""><div><time>Wednesday, October 28</time><h3>8 Years in the Mountains</h3><p>With the Greater China Society. Roger Li of Jiaxiang Education Group on closing the rural education gap in Sichuan. Moderated by Jenny Wu.</p><p class="hand">What can partnership do for under-resourced schools?</p></div></article>
+<article style="--i:1"><img src="board.jpg" alt=""><div><time>Thursday, October 29</time><h3>Behind the Board</h3><p>Dhruv Kapadia and Jonathan Briggs, two classmates who have served on school boards, over donuts and coffee.</p><p class="hand">What really happens in a school board meeting?</p></div></article>
+<article style="--i:2"><img src="reform.jpg" alt=""><div><time>Monday, November 30</time><h3>Leadership in Education Reform</h3><p>Melissa Wu, chief executive of Education Pioneers. Moderated by our own Maddie Ledet.</p><p class="hand">How do you attract great leaders, and keep them?</p></div></article>
+</div></div></section>
+
+<style>
+#pen{width:100%;max-height:46vh;display:block}.pn{transform:translateY(240px)}.on .pn{animation:grow .7s calc(var(--i)*.09s + .4s) cubic-bezier(.2,1.4,.4,1) both}@keyframes grow{from{transform:translateY(240px)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){.pn{transform:none}}
+</style>
+<section class="s" style="--b:var(--pink);--f:var(--ink);--d:#ffb0cd"><div class="bg rays"><i></i></div><div class="in two"><div><h2 style="font-size:clamp(33px,5.2vw,66px)">We launched our Cambridge Schools volunteer program</h2></div>
+<div><svg id="pen" viewBox="0 0 440 230" role="img" aria-label="Ten coloured pencils springing up in a row"></svg></div></div></section>
+
+<section class="s mid" style="--b:var(--teal);--d:#127b8b"><div class="bg rings"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i></div>
+<div class="in"><h2>We met</h2><div class="big huge pop" style="color:var(--sun)" data-to="7">7</div><h2>times this year</h2></div></section>
+
+<style>
+.pol{position:relative;height:min(78vh,760px);width:min(100%,78vh);margin:auto}.cn{grid-template-columns:minmax(0,.55fr) minmax(0,1.45fr)!important}.pol figure{position:absolute;margin:0;background:#fff;padding:10px 10px 34px;box-shadow:0 16px 34px #0006;width:57%}.pol img{width:100%;aspect-ratio:1;object-fit:cover}
+.pol figure:nth-child(1){left:0;top:0;rotate:-7deg}.pol figure:nth-child(2){right:0;top:12%;rotate:6deg}.pol figure:nth-child(3){left:22%;bottom:0;rotate:-2deg}
+.on .pol figure{animation:drop .7s calc(var(--i)*.35s + .4s) cubic-bezier(.2,1.2,.4,1) both}@keyframes drop{from{opacity:0;transform:translateY(-80vh) rotate(50deg)}to{opacity:1;transform:none}}
+@media(max-width:700px){.cn{grid-template-columns:1fr!important}.pol{height:min(56vh,100vw);width:min(100%,56vh)}}
+</style>
+<section class="s" style="--b:var(--coral);--f:var(--ink);--d:#ff7d54"><div class="bg tape" data-t="Snacks"></div><div class="in two cn"><div><h2 style="font-size:clamp(38px,5.4vw,70px)">Then we did a craft night</h2><p class="hand a" style="--i:6;margin-top:18px;font-size:clamp(28px,3.4vw,44px)">and found out how talented you all are</p></div>
+<div class="pol"><figure style="--i:0"><img src="welcome.jpg" alt="Drawing flowers on a card beside a painted Welcome sign"></figure><figure style="--i:1"><img src="paints.jpg" alt="Paint pots, brushes and coloured card"></figure><figure style="--i:2"><img src="thanks.jpg" alt="Hands drawing a flower card next to a finished Thank You card"></figure></div></div></section>
+
+<style>
+.les{display:grid;gap:clamp(12px,2.2vh,22px)}.les div{display:grid;grid-template-columns:clamp(46px,8vw,100px) 1fr;gap:clamp(12px,2vw,28px);align-items:center}.les b{font:900 clamp(56px,9vw,112px)/.85 Rubik,system-ui,sans-serif;color:var(--n)}
+</style>
+<section class="s" style="--b:var(--night);--d:#2a1a49;--n:var(--pink)"><div class="bg rays"><i></i></div><div class="in"><h2>What we learned about running this</h2><div class="les" id="l1"></div></div></section>
+
+<style>
+.ty{font-size:clamp(38px,min(6.6vw,10vh),82px)}.in:has(.ppl){gap:clamp(6px,1.6vh,18px)}.all{max-width:780px;font-size:clamp(17px,1.9vw,21px)}
+.ppl{display:grid;grid-template-columns:repeat(4,1fr);max-width:max(330px,min(780px,96vh));gap:18px clamp(12px,2.4vw,30px)}
+.env{background:none;border:0;padding:0;cursor:pointer;position:relative;color:var(--ink);width:100%}.env svg{display:block;width:100%;height:auto;overflow:visible;transition:transform .2s}.env:hover svg{transform:translateY(-8px) rotate(-3deg)}
+.env span{position:absolute;inset:auto 2px 4%;text-align:center;font-size:clamp(19px,2.5vw,29px)}
+.env .up,.env .dn{transition:transform .25s;transform-origin:0 66px}.env .up{transform:scaleY(0)}.env .cd{transition:transform .35s .2s;transform:translateY(56px)}
+.env.o .dn{transform:scaleY(0)}.env.o .up{transform:none;transition-delay:.2s}.env.o .cd{transform:none}
+dialog{border:0;padding:clamp(28px,6vw,56px);width:min(580px,calc(100vw - 32px));background:var(--c);color:var(--ink);overflow:visible}
+dialog[open]{animation:card .6s cubic-bezier(.2,1.3,.4,1)}dialog::backdrop{background:#1c1033d9}@keyframes card{from{transform:translateY(60vh) rotate(-14deg) scale(.5);opacity:0}}
+dialog h3{font-size:clamp(44px,9vw,64px);margin:0 0 14px;font-weight:400}dialog p{font-size:20px;margin:0 0 28px}
+dialog{max-height:calc(100% - 24px)}
+dialog button{font:600 17px Figtree,system-ui,sans-serif;min-height:48px;padding:8px 20px;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer;margin:0 8px 8px 0}#nx{background:var(--ink);color:#fff}dialog :focus-visible{outline-color:var(--ink)}
+#cf i{position:absolute;left:50%;top:30%;width:11px;height:16px;background:var(--k);pointer-events:none;animation:fly 1.7s ease-out both}@keyframes fly{to{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+@media (prefers-reduced-motion:reduce){#cf{display:none}}
+@media(max-width:700px){.ppl{gap:12px 9px;max-width:none}.in:has(.ppl){gap:14px}.env span{font-size:clamp(14px,4.4vw,24px)}}
+</style>
+<section class="s" style="--b:var(--teal);--d:#0f7686"><div class="bg rays"><i></i></div><div class="in"><h2 class="ty">Thank you, everyone</h2><p class="a all" style="--i:3">We know how packed this semester was, and you still made room for the Ed PIC. Thank you for that. We would love to see even more of you in the spring, hear what you are excited about and host cool events together. We’re so happy you are here.</p><div class="ppl" id="ppl"></div></div></section>
+</main>
+<nav><button id="pv" aria-label="Previous">Back</button><button id="nt">Start</button></nav>
+<dialog id="dlg" aria-labelledby="dn"><div id="cf" aria-hidden="true"></div><h3 class="hand" id="dn"></h3><p id="dt"></p><button id="nx">Next envelope</button><button id="cl">Close</button></dialog>
+
+<script>{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const C=['#ff7a5c','#f7e65c','#ff8fb1','#8fb4ff','#ffb347','#8be0b4','#c9a6ff','#fff3d6'];
+$('pen').innerHTML=['#e5482d','#0b6b7a','#ff8fb1','#3f62c9','#f28c1e','#7a3f9d','#2f8f5b','#c22f5f','#1aa3b5','#8a4b2a'].map((c,i)=>{const x=i*44+6,y=[34,12,46,22,6,38,18,50,10,30][i];
+ return `<g class="pn" style="--i:${i}"><path fill="#f3cfa0" d="M${x} ${y+42}L${x+16} ${y}L${x+32} ${y+42}Z"/><path fill="${c}" d="M${x+10.5} ${y+14}L${x+16} ${y}L${x+21.5} ${y+14}ZM${x} ${y+42}q5.3 -7 10.6 0q5.4 -7 10.7 0q5.4 -7 10.7 0V230H${x}Z"/><path fill="#0002" d="M${x+21.3} ${y+42}q5.4 -7 10.7 0V230h-10.7Z"/><path fill="#fff4" d="M${x+3} ${y+44}h4V230h-4Z"/></g>`}).join('');
+const P=[["Tani", "Thank you for bringing such warmth and thoughtfulness to the team. You invited all of us home before we had even properly met, and of course you came to craft night with snackies."],
+["Olivia", "Thank you for bringing so much passion to this work. Our volunteer program got off the ground because of you."],
+["Sammy", "Thank you for taking on the mammoth task of managing funding for the PIC. You kept track of the funds, the deadlines and the line items so the rest of us didn’t have to."],
+["Aklima", "I honestly don’t know how you do it all. You have so much on your plate, and you still walk in with your arms full. Craft night would not have been the same without you. Thank you for bringing so much heart to this team. Come over any day, I mean it. 🌻"],
+["Vyo", "I love your ideas and your meticulousness. The fishbowl was all you, and I can’t wait for us to make it happen in the spring. Thank you!"],
+["Jehan", "Thank you for bringing warmth and so much heart to this team. You are so kind."],
+["Katherine", "Thank you for keeping it fun, stairwell adventures included, and for learning from everyone."],
+["Jenny", "You are kind, fun and so passionate about education. Thank you for bringing all of that to the team."]];
+const LS=[['Finding a shared hour is the hardest job','One When2Meet, sent three times. We settled on Tuesdays at 3 PM, with a second slot in rotation for anyone who can’t make it.'],['Fold the fun into the meeting','Craft night took the place of that week’s meeting and brought out the liveliest day of the semester.'],['Ask for money ten days out','Sammy needs a short blurb and your line items at least ten days ahead to file a KSSG request.']];
+const les=(a,o)=>a.map(([h,t],i)=>`<div class="a" style="--i:${i*4+4}"><b>${i+o}</b><div style="display:block"><h3>${h}</h3><p>${t}</p></div></div>`).join('');
+$('l1').innerHTML=les(LS,1);
+$('b0').innerHTML=[['8%','12%',70,0],['82%','14%',120,1],['68%','62%',170,2],['90%','74%',80,3],['55%','8%',60,4],['46%','82%',90,1],['5%','84%',60,2]].map(([x,y,z,c],i)=>`<i style="--x:${x};--y:${y};--z:${z/13}vmax;--c:${['#0b6b7a','#ffe14d','#ff9ec0','#2f4fd0','#fff'][c]};--t:${3+i%3}s"></i>`).join('');
+document.querySelectorAll('.tape').forEach(e=>e.innerHTML=('<b>'+(e.dataset.t+' ').repeat(e.dataset.t.length>12?6:16)+'</b>').repeat(6));
+document.querySelectorAll('h1,h2').forEach(h=>h.innerHTML=h.textContent.split(' ').map((w,i)=>`<span class="w"><span style="--n:${i}">${w}</span></span>`).join(' '));
+$('ppl').innerHTML=P.map(([n],i)=>`<button class="env" id="env-${i}" aria-label="Open ${n}’s envelope"><svg viewBox="0 0 240 216" aria-hidden="true"><path class="up" fill="${C[i%8]}" d="M0 66L120 0L240 66Z"/><path fill="#0004" d="M0 66H240V216H0Z"/><path fill="${C[i%8]}" d="M0 66H240V216H0Z" opacity=".55"/><g class="cd"><path fill="#fff" d="M16 22H224V156H16Z"/><path stroke="#0b6b7a" stroke-width="4" d="M44 46H196M44 62H160"/></g><path fill="${C[i%8]}" d="M0 66L120 140L240 66V216H0Z"/><path fill="#fff3" d="M0 216L100 128L120 140L140 128L240 216Z"/><g class="dn"><path fill="${C[i%8]}" d="M0 66H240L120 148Z"/><path fill="#0002" d="M0 66H240L120 148Z"/></g></svg><span class="hand">${n}</span></button>`).join('');
+
+const K=$('deck'),S=[...K.children].filter(e=>e.matches('.s'));let cur=-1;
+$('bar').innerHTML='<i></i>'.repeat(S.length);const B=[...$('bar').children];
+const show=i=>{if(i==cur)return;cur=i;S.forEach((s,j)=>{s.classList.toggle('on',j==i);s.inert=j!=i});B.forEach((b,j)=>b.classList.toggle('d',j<=i));
+ $('pv').hidden=!i;$('nt').textContent=!i?'Start':i==S.length-1?'Watch again':'Next';
+ const n=S[i].querySelector('[data-to]');if(n&&!calm){const to=+n.dataset.to;let v=0;clearInterval(show.t);n.textContent=0;show.t=setInterval(()=>{n.textContent=++v;if(v>=to)clearInterval(show.t)},700/to)}};
+const go=i=>{i=(i+S.length)%S.length;K.scrollTo({left:i*K.clientWidth,behavior:calm||Math.abs(i-cur)>1?'instant':'smooth'})};
+K.addEventListener('scroll',()=>show(Math.round(K.scrollLeft/K.clientWidth)),{passive:true});
+addEventListener('resize',()=>K.scrollTo({left:cur*K.clientWidth,behavior:'instant'}));
+$('nt').addEventListener('click',()=>go(cur+1));$('pv').addEventListener('click',()=>go(cur-1));
+K.addEventListener('click',e=>{if(e.target.closest('button')||String(getSelection()))return;if(e.clientX<innerWidth*.3){if(cur)go(cur-1)}else if(cur<S.length-1)go(cur+1)});
+addEventListener('keydown',e=>{if($('dlg').open)return;if(e.key=='ArrowRight'&&cur<S.length-1){e.preventDefault();go(cur+1)}if(e.key=='ArrowLeft'&&cur){e.preventDefault();go(cur-1)}});
+show(0);
+
+const D=$('dlg');let k=0;
+const shut=()=>document.querySelectorAll('.env.o').forEach(e=>e.classList.remove('o'));
+const fill=i=>{shut();k=i;$('env-'+i).classList.add('o');D.style.setProperty('--c',C[i%8]);$('dn').textContent='Dear '+P[i][0]+',';$('dt').textContent=P[i][1];
+ $('cf').innerHTML=[...Array(44)].map((_,j)=>{const a=Math.random()*6.28,r=180+Math.random()*340;return `<i style="--k:${['#ffe14d','#ff6b3d','#ff9ec0','#fff','#2f4fd0'][j%5]};--x:${Math.cos(a)*r}px;--y:${Math.sin(a)*r+120}px;--r:${Math.random()*900}deg"></i>`}).join('')};
+$('ppl').addEventListener('click',e=>{const b=e.target.closest('.env');if(!b)return;const f=true;fill(+b.id.slice(4));setTimeout(()=>{if(!D.open)D.showModal()},f&&!calm?550:0)});
+$('nx').addEventListener('click',()=>{D.close();fill((k+1)%P.length);D.showModal()});
+D.addEventListener('close',()=>{if(!D.open)shut()});
+$('cl').addEventListener('click',()=>D.close());
+D.addEventListener('click',e=>{if(e.target==D){const r=D.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)D.close()}});
+}</script></body></html>
