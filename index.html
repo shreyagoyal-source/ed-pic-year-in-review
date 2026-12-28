@@ -18,7 +18,7 @@ p{margin:0;max-width:56ch}img{max-width:100%;display:block}
 .two{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,5vw,72px);align-items:center}
 #bar{position:fixed;inset:14px max(3vw,14px) auto;display:flex;gap:5px;z-index:5;pointer-events:none}#bar i{flex:1;height:5px;border-radius:3px;background:#0004;overflow:hidden}#bar i::after{content:"";display:block;height:100%;background:#fff;transform:scaleX(0);transform-origin:0 0;transition:transform .5s}#bar .d::after{transform:none}
 nav{position:fixed;inset:auto max(3vw,14px) 18px;display:flex;justify-content:space-between;z-index:5;pointer-events:none}
-nav button{pointer-events:auto;min-width:56px;height:56px;padding:0 24px;border:0;border-radius:28px;background:var(--ink);color:#fff;font:700 18px Figtree,system-ui,sans-serif;cursor:pointer}nav button:hover{background:#000}nav [hidden]{display:block;visibility:hidden}
+nav button{pointer-events:auto;min-width:56px;height:56px;padding:0 24px;border:0;border-radius:28px;background:var(--ink);color:#fff;font:700 18px Figtree,system-ui,sans-serif;cursor:pointer}nav button:hover{background:#000}#mu{padding:0;width:56px;display:grid;place-items:center}#mu[aria-pressed=true] .sl{display:none}nav [hidden]{display:block;visibility:hidden}
 :focus-visible{outline:3px solid #fff;outline-offset:3px}
 /* entrances: held back only on slides not yet reached */
 .a{opacity:0}.on .a{animation:up .6s calc(var(--i,0)*.13s + .15s) cubic-bezier(.2,.9,.3,1.2) both}@keyframes up{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:none}}
@@ -43,7 +43,7 @@ nav button{pointer-events:auto;min-width:56px;height:56px;padding:0 24px;border:
 .huge{line-height:.8}
 </style>
 <section class="s mid" style="--b:var(--blue);--d:#3d5de0"><div class="bg rings"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i></div>
-<div class="in"><h2>This year we hosted</h2><div class="big huge pop" style="color:var(--sun)" data-to="3">3</div><h2>events</h2></div></section>
+<div class="in"><h2>This semester we hosted</h2><div class="big huge pop" style="color:var(--sun)" data-to="3">3</div><h2>events</h2></div></section>
 
 <style>
 .evs{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,44px)}.evs img{width:100%;height:min(34vh,420px);object-fit:contain;object-position:0 50%;margin-bottom:16px}
@@ -100,7 +100,8 @@ dialog button{font:600 17px Figtree,system-ui,sans-serif;min-height:48px;padding
 </style>
 <section class="s" style="--b:var(--teal);--d:#0f7686"><div class="bg rays"><i></i></div><div class="in"><h2 class="ty">Thank you, everyone</h2><p class="a all" style="--i:3">We know how packed this semester was, and you still made room for the Ed PIC. Thank you for that. We would love to see even more of you in the spring, hear what you are excited about and host cool events together. We’re so happy you are here.</p><div class="ppl" id="ppl"></div></div></section>
 </main>
-<nav><button id="pv" aria-label="Previous">Back</button><button id="nt">Start</button></nav>
+<nav><button id="pv" aria-label="Previous">Back</button><button id="mu" aria-label="Play music" aria-pressed="false"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M9 4.5 20 2v13.6a3.4 3.4 0 1 1-2-3.1V7l-7 1.6v9a3.4 3.4 0 1 1-2-3.1Z"/><path class="sl" stroke="#ff6b3d" stroke-width="2.6" stroke-linecap="round" d="M3 3l18 18"/></svg></button><button id="nt">Start</button></nav>
+<audio id="au" src="music.mp3" loop preload="auto"></audio>
 <dialog id="dlg" aria-labelledby="dn"><div id="cf" aria-hidden="true"></div><h3 class="hand" id="dn"></h3><p id="dt"></p><button id="nx">Next envelope</button><button id="cl">Close</button></dialog>
 
 <script>{
@@ -136,6 +137,18 @@ $('nt').addEventListener('click',()=>go(cur+1));$('pv').addEventListener('click'
 K.addEventListener('click',e=>{if(e.target.closest('button')||String(getSelection()))return;if(e.clientX<innerWidth*.3){if(cur)go(cur-1)}else if(cur<S.length-1)go(cur+1)});
 addEventListener('keydown',e=>{if($('dlg').open)return;if(e.key=='ArrowRight'&&cur<S.length-1){e.preventDefault();go(cur+1)}if(e.key=='ArrowLeft'&&cur){e.preventDefault();go(cur-1)}});
 show(0);
+
+/* music starts with the first tap, since browsers block sound before one */
+const A=$('au'),M=$('mu');let off=false,held=false;try{off=localStorage.getItem('edpic-music')=='off'}catch{}
+A.volume=.55;
+const lab=()=>{const p=!A.paused;M.setAttribute('aria-pressed',p);M.setAttribute('aria-label',p?'Turn music off':'Play music')};
+A.addEventListener('play',lab);A.addEventListener('pause',lab);
+const play=()=>A.play().catch(()=>{});
+const first=e=>{if(off||e.target.closest?.('#mu')||(e.type=='keydown'&&!/^(Arrow|Enter| )/.test(e.key)))return;play()};
+for(const t of['click','touchend','keydown'])addEventListener(t,first);
+A.addEventListener('playing',()=>{for(const t of['click','touchend','keydown'])removeEventListener(t,first)},{once:true});
+M.addEventListener('click',()=>{off=!A.paused;off?A.pause():play();try{localStorage.setItem('edpic-music',off?'off':'on')}catch{}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){held=!A.paused;A.pause()}else if(held&&!off)play()});
 
 const D=$('dlg');let k=0;
 const shut=()=>document.querySelectorAll('.env.o').forEach(e=>e.classList.remove('o'));
